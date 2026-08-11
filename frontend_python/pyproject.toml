@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "etl-frontend"
 version = "1.0.0"
 description = "Data Engineering / ETL Pipeline frontend dashboard"
-requires-python = ">=3.9,<3.10"
+requires-python = ">=3.10,<3.11"
 authors = [{name = "ETL Platform"}]
 dependencies = []
 
