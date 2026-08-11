@@ -27,7 +27,6 @@ def current_branch() -> str:
 
 
 def python_cmd_for(version: str) -> str:
-    # Prefer Windows py launcher
     return "py -%s" % version
 
 
@@ -37,9 +36,15 @@ def major_minor(version_str: str) -> Tuple[int, int]:
 
 
 def check_interpreter(version: str) -> Tuple[bool, str]:
-    cmd = python_cmd_for(version) + " -c "import sys; print('%s.%s.%s' % sys.version_info[:3])""
+    code = "import sys; print('%s.%s.%s' % sys.version_info[:3])"
+    cmd = [sys.executable]
+    # Prefer the requested version via py launcher when available
     try:
-        out = subprocess.check_output(cmd, shell=True, universal_newlines=True).strip()
+        out = subprocess.check_output(
+            ["py", "-%s" % version, "-c", code],
+            universal_newlines=True,
+            stderr=subprocess.STDOUT,
+        ).strip()
         ok = major_minor(out) == major_minor(version)
         return ok, out
     except Exception as exc:  # noqa: BLE001
