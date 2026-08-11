@@ -4,8 +4,8 @@ Data Engineering / ETL Pipeline — Architecture
 Branch model
 ------------
 Exactly 20 FE/BE version-combination branches of the form Python_FE<FE>_BE<BE>
-with FE != BE. Current documentation baseline: Python_FE3.9_BE3.12
-(Frontend Python 3.9, Backend Python 3.12).
+with FE != BE. Current documentation baseline: Python_FE3.9_BE3.13
+(Frontend Python 3.9, Backend Python 3.13).
 
 Logical flow
 ------------
