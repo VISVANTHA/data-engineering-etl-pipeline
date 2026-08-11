@@ -7,8 +7,8 @@ import sys
 from pathlib import Path
 
 EXPECTED_FRONTEND = "3.10"
-EXPECTED_BACKEND = "3.9"
-EXPECTED_BRANCH = "Python_FE3.10_BE3.9"
+EXPECTED_BACKEND = "3.11"
+EXPECTED_BRANCH = "Python_FE3.10_BE3.11"
 
 
 def repo_root() -> Path:
