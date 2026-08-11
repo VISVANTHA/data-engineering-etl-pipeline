@@ -1,0 +1,12 @@
+tool: pymcdc
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "pymcdc"
+target_files:
+  - mcdc_decision.py
+run:
+  command: "bash run_pymcdc.sh"
+expects:
+  - fixture_present: true

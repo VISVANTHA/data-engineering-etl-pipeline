@@ -1,0 +1,12 @@
+tool: cosmic-ray
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "cosmic-ray"
+target_files:
+  - calculator.py
+run:
+  command: "bash run_cosmic_ray.sh"
+expects:
+  - fixture_present: true

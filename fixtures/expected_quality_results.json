@@ -1,0 +1,8 @@
+{
+  "overall_score": 100,
+  "schema_validation": "PASS",
+  "null_check": "PASS",
+  "duplicate_check": "PASS",
+  "range_check": "PASS",
+  "freshness_check": "PASS"
+}

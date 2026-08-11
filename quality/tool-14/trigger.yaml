@@ -1,0 +1,12 @@
+tool: testmon
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "testmon"
+target_files:
+  - util_functions.py
+run:
+  command: "bash run_testmon.sh"
+expects:
+  - fixture_present: true

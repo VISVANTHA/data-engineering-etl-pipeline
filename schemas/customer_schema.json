@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "customer_id",
+    "name",
+    "email",
+    "country",
+    "signup_date"
+  ],
+  "properties": {
+    "customer_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "signup_date": {
+      "type": "string"
+    }
+  }
+}

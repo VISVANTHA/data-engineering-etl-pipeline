@@ -1,0 +1,12 @@
+tool: crosshair
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "crosshair"
+target_files:
+  - contract_examples.py
+run:
+  command: "bash run_crosshair.sh"
+expects:
+  - fixture_present: true

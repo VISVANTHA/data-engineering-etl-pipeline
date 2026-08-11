@@ -1,0 +1,12 @@
+tool: pip-audit
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "pip-audit"
+target_files:
+  - requirements.txt
+run:
+  command: "bash run_pip_audit.sh"
+expects:
+  - fixture_present: true

@@ -1,0 +1,12 @@
+tool: radon-lizard
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "radon-lizard"
+target_files:
+  - complexity_sample.py
+run:
+  command: "bash run_radon_lizard.sh"
+expects:
+  - fixture_present: true

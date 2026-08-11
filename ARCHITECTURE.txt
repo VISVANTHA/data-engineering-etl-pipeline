@@ -1,0 +1,39 @@
+Data Engineering / ETL Pipeline — Architecture
+==============================================
+
+Branch model
+------------
+Exactly 20 FE/BE version-combination branches of the form Python_FE<FE>_BE<BE>
+with FE != BE. Current documentation baseline: Python_FE3.9_BE3.10
+(Frontend Python 3.9, Backend Python 3.10).
+
+Logical flow
+------------
+User -> HTML Dashboard -> Frontend Python -> Backend API -> Pipeline Manager
+  -> Orchestrator -> Extraction -> Raw -> Transformation (clean/validate/normalize/
+     filter/aggregate/enrich) -> Data Quality -> Staging -> Loading
+     (database/warehouse/files/API) -> Monitoring -> Dashboard
+
+Packages
+--------
+frontend_python/  Independent dashboard package (requires-python pinned to FE)
+backend_python/   Independent API/engine package (requires-python pinned to BE)
+
+Shared ETL layers (repo root)
+-----------------------------
+ingestion/, extraction/, transformation/, loading/, pipelines/,
+orchestration/, data_quality/, storage/, monitoring/
+
+Data layers
+-----------
+data/raw -> data/staging -> data/processed
+
+Quality
+-------
+Single shared tree quality/tool-01 .. quality/tool-14
+No frontend_python/quality or backend_python/quality duplicates.
+
+Runtime validation
+------------------
+build_all.py and run_etl_pipeline.py fail fast unless the configured FE and BE
+interpreters match VERSIONS.json for the active branch.

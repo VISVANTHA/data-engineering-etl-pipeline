@@ -1,0 +1,12 @@
+tool: jscpd
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "jscpd"
+target_files:
+  - retail_order_processor.py
+run:
+  command: "bash run_jscpd.sh"
+expects:
+  - fixture_present: true

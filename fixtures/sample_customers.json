@@ -1,0 +1,37 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "country": "US",
+    "signup_date": "2024-01-15"
+  },
+  {
+    "customer_id": "C002",
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "country": "UK",
+    "signup_date": "2024-02-20"
+  },
+  {
+    "customer_id": "C003",
+    "name": "Carol Lee",
+    "email": "carol@example.com",
+    "country": "CA",
+    "signup_date": "2024-03-10"
+  },
+  {
+    "customer_id": "C004",
+    "name": "David Kim",
+    "email": "david@example.com",
+    "country": "US",
+    "signup_date": "2024-04-05"
+  },
+  {
+    "customer_id": "C005",
+    "name": "Eva Martinez",
+    "email": "eva@example.com",
+    "country": "MX",
+    "signup_date": "2024-05-12"
+  }
+]

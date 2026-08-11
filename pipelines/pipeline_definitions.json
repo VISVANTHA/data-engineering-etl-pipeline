@@ -1,0 +1,41 @@
+{
+  "pipelines": [
+    {
+      "id": "customer",
+      "name": "Customer Pipeline",
+      "type": "batch",
+      "schedule": "0 * * * *",
+      "entity": "customers",
+      "source": "fixtures/sample_customers.json"
+    },
+    {
+      "id": "product",
+      "name": "Product Pipeline",
+      "type": "batch",
+      "schedule": "15 * * * *",
+      "entity": "products",
+      "source": "fixtures/sample_products.json"
+    },
+    {
+      "id": "sales",
+      "name": "Sales Pipeline",
+      "type": "batch",
+      "schedule": "30 * * * *",
+      "entity": "sales",
+      "source": "fixtures/sample_sales.json"
+    },
+    {
+      "id": "analytics",
+      "name": "Analytics Pipeline",
+      "type": "batch",
+      "schedule": "45 * * * *",
+      "entity": "sales",
+      "source": "fixtures/sample_sales.json",
+      "depends_on": [
+        "customer",
+        "product",
+        "sales"
+      ]
+    }
+  ]
+}

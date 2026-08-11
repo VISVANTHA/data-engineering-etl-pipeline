@@ -1,0 +1,6 @@
+rules:
+  null_tolerance: 0
+  duplicate_tolerance: 0
+  min_price: 0
+  max_price: 100000
+  freshness_days: 3650

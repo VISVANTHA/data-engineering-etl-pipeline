@@ -1,0 +1,12 @@
+tool: cognitive-ast
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "cognitive-ast"
+target_files:
+  - complexity_sample.py
+run:
+  command: "bash run_complexipy.sh"
+expects:
+  - fixture_present: true

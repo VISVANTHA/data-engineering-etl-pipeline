@@ -1,0 +1,6 @@
+pipelines:
+  - customer
+  - product
+  - sales
+  - analytics
+default_retry_limit: 2

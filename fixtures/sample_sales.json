@@ -1,0 +1,50 @@
+[
+  {
+    "sale_id": "S001",
+    "customer_id": "C001",
+    "product_id": "P001",
+    "quantity": 2,
+    "amount": 59.98,
+    "sale_date": "2024-06-01"
+  },
+  {
+    "sale_id": "S002",
+    "customer_id": "C002",
+    "product_id": "P002",
+    "quantity": 1,
+    "amount": 49.99,
+    "sale_date": "2024-06-02"
+  },
+  {
+    "sale_id": "S003",
+    "customer_id": "C003",
+    "product_id": "P003",
+    "quantity": 3,
+    "amount": 29.97,
+    "sale_date": "2024-06-03"
+  },
+  {
+    "sale_id": "S004",
+    "customer_id": "C001",
+    "product_id": "P002",
+    "quantity": 1,
+    "amount": 49.99,
+    "sale_date": "2024-06-04"
+  },
+  {
+    "sale_id": "S005",
+    "customer_id": "C004",
+    "product_id": "P001",
+    "quantity": 5,
+    "amount": 149.95,
+    "sale_date": "2024-06-05"
+  },
+  {
+    "sale_id": "S006",
+    "customer_id": "C005",
+    "product_id": "P003",
+    "quantity": 1,
+    "amount": 9.99,
+    "sale_date": "2024-06-06"
+  }
+]

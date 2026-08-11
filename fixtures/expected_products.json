@@ -1,0 +1,23 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Widget A",
+    "category": "hardware",
+    "price": 29.99,
+    "active": true
+  },
+  {
+    "product_id": "P002",
+    "name": "Widget B",
+    "category": "hardware",
+    "price": 49.99,
+    "active": true
+  },
+  {
+    "product_id": "P003",
+    "name": "Service Plan",
+    "category": "service",
+    "price": 9.99,
+    "active": true
+  }
+]

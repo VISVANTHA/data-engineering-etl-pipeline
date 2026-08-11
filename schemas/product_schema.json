@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "product_id",
+    "name",
+    "category",
+    "price",
+    "active"
+  ],
+  "properties": {
+    "product_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number"
+    },
+    "active": {
+      "type": "boolean"
+    }
+  }
+}

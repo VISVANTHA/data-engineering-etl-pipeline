@@ -1,0 +1,12 @@
+tool: coverage-py-beniget
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "coverage-py-beniget"
+target_files:
+  - combined_analysis.py
+run:
+  command: "bash run_coverage_beniget.sh"
+expects:
+  - fixture_present: true

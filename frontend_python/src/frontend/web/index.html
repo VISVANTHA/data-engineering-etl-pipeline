@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Data Engineering / ETL Pipeline</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Production-like validation surface</p>
+        <h1>Data Engineering / ETL Pipeline</h1>
+        <p class="lede">Live pipeline control plane for ingestion, transformation, quality, staging, and loads.</p>
+      </div>
+      <div class="status-grid" id="header-status">
+        <div><span>Application Status</span><strong id="app-status">…</strong></div>
+        <div><span>Backend Connection</span><strong id="backend-status">…</strong></div>
+        <div><span>Current Branch</span><strong id="branch">…</strong></div>
+        <div><span>Frontend Python</span><strong id="fe-version">…</strong></div>
+        <div><span>Backend Python</span><strong id="be-version">…</strong></div>
+        <div><span>Pipeline Status</span><strong id="pipeline-status">…</strong></div>
+      </div>
+    </header>
+
+    <nav class="nav" id="nav">
+      <button data-section="overview" class="active">Overview</button>
+      <button data-section="pipelines">Pipelines</button>
+      <button data-section="jobs">Jobs</button>
+      <button data-section="sources">Data Sources</button>
+      <button data-section="transformations">Transformations</button>
+      <button data-section="quality">Data Quality</button>
+      <button data-section="loads">Data Loads</button>
+      <button data-section="monitoring">Monitoring</button>
+    </nav>
+
+    <main>
+      <section id="overview" class="section active">
+        <h2>Overview</h2>
+        <p class="section-note">Operational snapshot from the backend API.</p>
+        <div class="cards" id="overview-cards"></div>
+        <div class="flow" id="etl-flow"></div>
+        <div class="actions">
+          <button id="btn-seed" class="primary">Load Sample Data</button>
+          <button id="btn-run-customer" class="primary">Run Customer Pipeline</button>
+          <button id="btn-run-sales">Run Sales Pipeline</button>
+          <button id="btn-fail">Trigger Controlled Failure</button>
+        </div>
+      </section>
+
+      <section id="pipelines" class="section">
+        <h2>Pipelines</h2>
+        <p class="section-note">Select a pipeline to inspect stage-level execution.</p>
+        <div class="table-wrap"><table id="pipelines-table"></table></div>
+        <div id="pipeline-detail" class="detail"></div>
+      </section>
+
+      <section id="jobs" class="section">
+        <h2>Jobs</h2>
+        <div class="table-wrap"><table id="jobs-table"></table></div>
+      </section>
+
+      <section id="sources" class="section">
+        <h2>Data Sources</h2>
+        <div class="table-wrap"><table id="sources-table"></table></div>
+        <h3>Extractions</h3>
+        <div class="table-wrap"><table id="extractions-table"></table></div>
+      </section>
+
+      <section id="transformations" class="section">
+        <h2>Transformations</h2>
+        <div class="table-wrap"><table id="transformations-table"></table></div>
+      </section>
+
+      <section id="quality" class="section">
+        <h2>Data Quality</h2>
+        <div id="quality-summary" class="cards"></div>
+        <div class="table-wrap"><table id="quality-table"></table></div>
+        <div id="quality-detail" class="detail"></div>
+      </section>
+
+      <section id="loads" class="section">
+        <h2>Data Loads</h2>
+        <div class="table-wrap"><table id="loads-table"></table></div>
+      </section>
+
+      <section id="monitoring" class="section">
+        <h2>Monitoring</h2>
+        <div class="cards" id="monitoring-cards"></div>
+        <div class="chart" id="monitoring-chart"></div>
+        <div class="table-wrap"><table id="failures-table"></table></div>
+      </section>
+    </main>
+  </div>
+  <script>
+    window.ETL_CONFIG = {
+      backendUrl: "http://127.0.0.1:8765",
+      frontendPython: "__FE_VERSION__",
+      branch: "__BRANCH__"
+    };
+  </script>
+  <script src="/app.js"></script>
+</body>
+</html>

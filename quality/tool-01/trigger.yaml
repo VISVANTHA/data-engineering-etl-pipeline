@@ -1,0 +1,12 @@
+tool: beniget
+version: "1.0.0"
+language: python
+language_version: "3.9"
+technique: "Quality Tool Trigger"
+classification: "beniget"
+target_files:
+  - def_use_analysis.py
+run:
+  command: "bash run_beniget.sh"
+expects:
+  - fixture_present: true
