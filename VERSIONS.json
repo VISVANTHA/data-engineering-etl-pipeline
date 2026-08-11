@@ -1,6 +1,6 @@
 {
-  "branch": "Python_FE3.10_BE3.12",
+  "branch": "Python_FE3.10_BE3.13",
   "frontend_python": "3.10",
-  "backend_python": "3.12",
+  "backend_python": "3.13",
   "application": "Data Engineering / ETL Pipeline"
 }
