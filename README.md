@@ -6,9 +6,9 @@ FE/BE Python version-combination branches.
 
 ## Current branch baseline
 
-- Branch: `Python_FE3.10_BE3.11`
+- Branch: `Python_FE3.10_BE3.12`
 - Frontend Python: **3.10**
-- Backend Python: **3.11**
+- Backend Python: **3.12**
 
 ## Architecture
 
@@ -86,7 +86,7 @@ Frontend and backend are independently buildable:
 
 ```bash
 cd frontend_python && py -3.10 -m build
-cd backend_python && py -3.11 -m build
+cd backend_python && py -3.12 -m build
 ```
 
 Artifacts land in `frontend_python/dist/` and `backend_python/dist/`.
